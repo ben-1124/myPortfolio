@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ben Johnson | Developer & Cybersecurity Enthusiast</title>
+    <meta name="description"
+        content="Portfolio of Ben Johnson, Software Developer and Cybersecurity enthusiast based in Bengaluru, India.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Glow Effect for Cursor -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Ben<span class="highlight">.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#cybersec" class="nav-link">Cybersecurity</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="close-menu-btn"><i class="fas fa-times"></i></div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#cybersec">Cybersecurity</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="particles-bg"></div>
+            <div class="container hero-container animate-fade-in">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="name">Ben Johnson.</h1>
+                <h2 class="title">
+                    I build <span class="typing-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="summary">
+                    MCA student specializing in full stack development, building scalable web applications using Java
+                    Spring Boot and modern frontend technologies.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Check out my work</a>
+                    <a href="#contact" class="btn btn-outline">Let's connect</a>
+                </div>
+                <div class="social-links hero-socials">
+                    <a href="https://www.linkedin.com/in/ben-johnson-9792a0236?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                        target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/ben-1124" target="_blank" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="mailto:benjohnsonverananickal1@gmail.com" aria-label="Email"><i
+                            class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text glass-card hover-glow">
+                        <p>Entry-level Software Engineer with hands-on experience building full-stack applications using
+                            Java Spring Boot and MySQL. Developed a POS billing system during internship, implementing
+                            REST APIs and real-time transaction handling. Strong foundation in backend development and
+                            eager to contribute to scalable software systems while continuously learning.</p>
+                        <ul class="about-highlights">
+                            <li><i class="fas fa-terminal"></i> Strong skills in Java Spring Boot, SQL, and robust
+                                backend development.</li>
+                            <li><i class="fas fa-code-branch"></i> Experience building end-to-end real-world
+                                applications, like a fully functional POS billing software.</li>
+                            <li><i class="fas fa-server"></i> Knowledgeable in Linux systems, REST APIs architecture,
+                                and efficient database management.</li>
+                            <li><i class="fas fa-shield-alt"></i> Exposure to modern cybersecurity tools and SEO
+                                optimization strategies.</li>
+                            <li><i class="fas fa-rocket"></i> Deeply passionate about highly scalable systems and
+                                embracing modern technologies.</li>
+                        </ul>
+                    </div>
+                    <div class="about-image-container">
+                        <div class="about-image">
+                            <img src="profile.jpg" alt="Ben Johnson" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+
+                    <!-- Programming -->
+                    <div class="skill-category glass-card hover-lift">
+                        <div class="category-header">
+                            <i class="fas fa-code category-icon"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Java</span><span>90%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Spring Boot</span><span>85%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web -->
+                    <div class="skill-category glass-card hover-lift">
+                        <div class="category-header">
+                            <i class="fas fa-laptop-code category-icon"></i>
+                            <h3>Web Tech</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>HTML & CSS</span><span>90%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>JavaScript</span><span>80%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category glass-card hover-lift">
+                        <div class="category-header">
+                            <i class="fas fa-database category-icon"></i>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>MySQL</span><span>85%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass-card hover-lift">
+                        <div class="category-header">
+                            <i class="fas fa-tools category-icon"></i>
+                            <h3>Tools & Environment</h3>
+                        </div>
+                        <div class="tools-tags">
+                            <span class="tool-tag"><i class="fab fa-git-alt"></i> Git</span>
+                            <span class="tool-tag"><i class="fab fa-github"></i> GitHub</span>
+                            <span class="tool-tag"><i class="fas fa-code"></i> VS Code</span>
+                            <span class="tool-tag"><i class="fas fa-paint-brush"></i> UI/UX Design</span>
+                            <span class="tool-tag"><i class="fab fa-figma"></i> Figma</span>
+                            <span class="tool-tag"><i class="fas fa-object-group"></i> Stitch</span>
+                            <span class="tool-tag"><i class="fas fa-rocket"></i> Postman</span>
+                            <span class="tool-tag"><i class="fas fa-plug"></i> API Testing</span>
+                            <span class="tool-tag"><i class="fas fa-robot"></i> Copilot</span>
+                            <span class="tool-tag"><i class="fas fa-user-astronaut"></i> Antigravity</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="exp-edu section-padding reveal">
+            <div class="container">
+                <div class="timeline-container">
+
+                    <!-- Experience -->
+                    <div class="timeline-column">
+                        <h2 class="section-title"><i class="fas fa-briefcase"></i> Experience</h2>
+                        <div class="timeline">
+                            <div class="timeline-item glass-card hover-border">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Feb 2026 – Present</div>
+                                <h3 class="timeline-role">Full Stack Developer Intern</h3>
+                                <h4 class="timeline-company">Nano Stream Technologies</h4>
+                                <ul class="timeline-desc">
+                                    <li>Built a comprehensive POS billing system from scratch.</li>
+                                    <li>Developed secure and scalable REST APIs using Spring Boot.</li>
+                                    <li>Designed intuitive UI/UX for faster billing operations.</li>
+                                    <li>Implemented real-time billing and automated invoice generation.</li>
+                                </ul>
+                            </div>
+                            <div class="timeline-item glass-card hover-border">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">June 2025 – July 2025</div>
+                                <h3 class="timeline-role">SEO Analyst Intern</h3>
+                                <h4 class="timeline-company">Avigdor Cybertech</h4>
+                                <ul class="timeline-desc">
+                                    <li>Improved website SEO ranking across major search engines.</li>
+                                    <li>Worked on cybersecurity blog writing and optimization.</li>
+                                    <li>Utilized keyword tools like Google Keyword Planner to drive targeted traffic.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="timeline-column">
+                        <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h2>
+                        <div class="timeline">
+                            <div class="timeline-item glass-card hover-border">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2024 – 2026</div>
+                                <h3 class="timeline-role">Master of Computer Applications (MCA)</h3>
+                                <h4 class="timeline-company">Kristu Jayanti College</h4>
+                                <p class="timeline-desc">Focusing on advanced software engineering, backend systems, and
+                                    modern web applications.</p>
+                            </div>
+                            <div class="timeline-item glass-card hover-border">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2021 – 2023</div>
+                                <h3 class="timeline-role">Bachelor of Computer Applications (BCA)</h3>
+                                <h4 class="timeline-company">Koshys Group of Management Studies</h4>
+                                <p class="timeline-desc">Graduated with a strong foundation in computer science
+                                    principles and programming languages.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- POS Software Project -->
+                    <div class="project-card glass-card hover-lift">
+                        <div class="project-image">
+                            <!-- Using a placeholder background for realism -->
+                            <div class="project-img-placeholder" style="background-image: url('pos.png');">
+                                <div class="overlay">
+                                    <a href="#" class="project-link" aria-label="View Project Mode"><i
+                                            class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Restaurant POS Billing Software</h3>
+                                <div class="project-links">
+                                    <a href="https://github.com/ben-1124" target="_blank" aria-label="GitHub Repo"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                A full-fledged Point of Sale (POS) system designed for restaurants. Handles real-time
+                                billing, order management securely, payment processing, and fast automated invoice
+                                generation.
+                            </p>
+                            <div class="project-tech">
+                                <span>Spring Boot</span>
+                                <span>MySQL</span>
+                                <span>TypeScript</span>
+                                <span>HTML/CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- UI/UX Design Project -->
+                    <div class="project-card glass-card hover-lift">
+                        <div class="project-image">
+                            <div class="project-img-placeholder"
+                                style="background-image: url('uiux.png'); border-radius:12px;">
+                                <div class="overlay">
+                                    <a href="#" class="project-link" aria-label="View Project Mode"><i
+                                            class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>RestaurantOS UI/UX Design</h3>
+                                <div class="project-links">
+                                    <a href="#" aria-label="Figma Link"><i class="fab fa-figma"></i></a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                A modern, sleek login interface designed for an all-in-one restaurant operations system.
+                                Focuses on user-centric aesthetics, engineered for speed and designed for clarity.
+                            </p>
+                            <div class="project-tech">
+                                <span>Figma</span>
+                                <span>Stitch</span>
+                                <span>UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car Detailing Landing Page Project -->
+                    <div class="project-card glass-card hover-lift">
+                        <div class="project-image">
+                            <div class="project-img-placeholder"
+                                style="background-image: url('car-detailing.png'); border-radius:12px;">
+                                <div class="overlay">
+                                    <a href="#" class="project-link" aria-label="View Project Mode"><i
+                                            class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Premium Car Detailing Landing Page</h3>
+                                <div class="project-links">
+                                    <a href="#" target="_blank" aria-label="GitHub Repo"><i
+                                            class="fab fa-github"></i></a>
+                                    <a href="#" target="_blank" aria-label="Live Demo"><i
+                                            class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                A visually striking and modern landing page engineered for a complete vehicle care
+                                service. Features a dynamic user interface with fluid layouts and semantic structure
+                                perfectly aligned with brand aesthetics.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cybersecurity Section (Hacker Theme) -->
+        <section id="cybersec" class="cybersec section-padding reveal">
+            <div class="container">
+                <h2 class="section-title cyber-title"><span class="matrix-symbol">>_ </span> InfoSec & Cyber</h2>
+                <div class="cyber-content">
+                    <div class="terminal-card glass-card">
+                        <div class="terminal-header">
+                            <span class="btn-red"></span>
+                            <span class="btn-yellow"></span>
+                            <span class="btn-green"></span>
+                            <span class="terminal-title">ben@kali:~/skills</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="cmd"><span class="prompt">ben@kali:~$</span> nmap -sV target.htb</p>
+                            <p class="output blink-text">Starting Nmap 7.93...<br>Discovered open ports: 22/tcp, 80/tcp,
+                                443/tcp.</p>
+
+                            <p class="cmd active"><span class="prompt">ben@kali:~$</span> cat cyber_skills.txt</p>
+                            <ul class="hacker-list">
+                                <li><strong>Network Recon:</strong> Advanced Nmap scanning, Domain Finder</li>
+                                <li><strong>Networking:</strong> TCP/IP, Port Forwarding, DNS routing, HTTP/HTTPS
+                                    protocols</li>
+                                <li><strong>OS:</strong> Excellent Linux command-line fluency & bash scripting</li>
+                                <li><strong>OSINT:</strong> Domain analysis and open-source intelligence tools</li>
+                            </ul>
+                            <p class="cursor-block">_</p>
+                        </div>
+                    </div>
+                    <div class="cyber-badges">
+                        <div class="badge neon-border">
+                            <i class="fas fa-network-wired"></i>
+                            <span>TCP/IP & Web</span>
+                        </div>
+                        <div class="badge neon-border">
+                            <i class="fab fa-linux"></i>
+                            <span>Linux CLI</span>
+                        </div>
+                        <div class="badge neon-border">
+                            <i class="fas fa-search"></i>
+                            <span>Nmap & Recon</span>
+                        </div>
+                        <div class="badge neon-border">
+                            <i class="fas fa-shield-virus"></i>
+                            <span>Security Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info glass-card">
+                        <h3>Contact Information</h3>
+                        <p>I would appreciate the opportunity to be considered for any open role that aligns with my
+                            profile. I am committed to giving my best and building a successful career in software
+                            development.
+
+                            Thank you for your time and consideration.
+
+                        </p>
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span><a
+                                        href="mailto:benjohnsonverananickal1@gmail.com">benjohnsonverananickal1@gmail.com</a></span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+91 7034756306</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Bengaluru, India</span>
+                            </div>
+                        </div>
+                        <div class="social-links contact-socials">
+                            <a href="https://www.linkedin.com/in/ben-johnson-9792a0236?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                target="_blank" aria-label="LinkedIn" class="neon-hover"><i
+                                    class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/ben-1124" target="_blank" aria-label="GitHub"
+                                class="neon-hover"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#home">BJ<span class="highlight">.dev</span></a>
+            </div>
+            <p class="copyright">
+                &copy; <span id="year"></span> Ben Johnson. All rights reserved.
+            </p>
+            <div class="scroll-top-btn" aria-label="Scroll to top">
+                <i class="fas fa-arrow-up"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
